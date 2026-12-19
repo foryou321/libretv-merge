@@ -1,5 +1,5 @@
 {
- "name": "健康影视接口 · 28 源 · 2026-12-19",
+ "name": "健康影视接口 · 27 源 · 2026-12-19",
  "spider": "",
  "wallpaper": "",
  "sites": [
@@ -268,16 +268,6 @@
    "name": "滴滴资源站",
    "type": 1,
    "api": "https://api.ddapi.cc/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h28",
-   "name": "百度云资源站",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
