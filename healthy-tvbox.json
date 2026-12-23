@@ -1,5 +1,5 @@
 {
- "name": "健康影视接口 · 29 源 · 2026-12-23",
+ "name": "健康影视接口 · 28 源 · 2026-12-23",
  "spider": "",
  "wallpaper": "",
  "sites": [
@@ -75,9 +75,9 @@
   },
   {
    "key": "h8",
-   "name": "小鸡资源站",
+   "name": "爱坤资源站",
    "type": 1,
-   "api": "https://api.xiaojizy.live/provide/vod",
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -265,16 +265,6 @@
   },
   {
    "key": "h27",
-   "name": "爱坤资源站",
-   "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h28",
    "name": "滴滴资源站",
    "type": 1,
    "api": "https://api.ddapi.cc/api.php/provide/vod",
@@ -284,7 +274,7 @@
    "ext": ""
   },
   {
-   "key": "h29",
+   "key": "h28",
    "name": "百度云资源站",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod",
