@@ -1,19 +1,27 @@
 name: Upstream Sync
 on:
- schedule:
-   - cron: '20 */6 * * *'
- workflow_dispatch:
- 
+  schedule:
+    - cron: '20 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write        # ⚠️ 必须加，否则 GITHUB_TOKEN 没写权限
+
 jobs:
- sync_with_upstream:
-   runs-on: ubuntu-latest
-   steps:
-     - name: Checkout target repo
-       uses: actions/checkout@v3
-     - name: Sync Upstream
-       uses: aormsby/Fork-Sync-With-Upstream-action@v3.4
-       with:
-         target_repo_token: ${{ secrets.GITHUB_TOKEN }}
-         upstream_sync_repo: hcvxp/libretv-merge # 替换为上游仓库路径
-         upstream_sync_branch: main # 上游分支名称
-         target_sync_branch: main # 本地分支名称
+  sync_with_upstream:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout target repo
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      - name: Sync Upstream
+        uses: aormsby/Fork-Sync-With-Upstream-action@v3.4
+        with:
+          target_repo_token: ${{ secrets.GITHUB_TOKEN }}
+          upstream_sync_repo: hcvxp/libretv-merge
+          upstream_sync_branch: main
+          target_sync_branch: main
+          # 👇 关键：冲突时采用上游版本
+          upstream_pull_args: '--allow-unrelated-histories --no-rebase --strategy-option theirs'
