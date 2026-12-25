@@ -2,7 +2,8 @@ name: Upstream Sync
 on:
  schedule:
    - cron: '20 */6 * * *'
- workflow_dispatch:
+ workflow_dispatch: {} 
+ 
 jobs:
  sync_with_upstream:
    runs-on: ubuntu-latest
